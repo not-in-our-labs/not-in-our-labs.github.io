@@ -1004,6 +1004,26 @@ that women are stereotyped to possess less of than men"
 "Women are underrepresented in fields in which success is believed to require brilliance, but the reasons for this pattern are poorly understood. We investigated perceptions of a “masculinity-contest culture,” an organizational environment of ruthless competition, as a key mechanism whereby a perceived emphasis on brilliance discourages female participation. Across three preregistered correlational and experimental studies involving adult lay participants online (N = 870) and academics from more than 30 disciplines (N = 1,347), we found a **positive association between the perception that a field or an organization values brilliance and the perception that this field or organization is characterized by a masculinity-contest culture**. This association was particularly strong among women. In turn, **perceiving a masculinity-contest culture predicted lower interest and sense of belonging as well as stronger impostor feelings**. Experimentally reducing the perception of a masculinity-contest culture eliminated gender gaps in interest and belonging in a brilliance-oriented organization, suggesting possible avenues for intervention."
 
 
+
+### The brain differences between M/F are mostly based from otherwise size difference [@eliot2024remembering] [@eliot2021dump]
+
+Male brain is bigger than female brain, but explained by otherwise male body biggers.
+
+No other significant difference has been scientifically demonstrated.
+
+Still some ongoing debate, with studies finding contradicting differences.
+
+
+### No major difference in skills between M/F [@hyde2016sex] 
+
+"Stereotypes hold that males excel in math and spatial skills, and females excel on verbal tests."
+
+"Meta-analyses contradict these stereotypes, for example, females equal males in math skills."
+
+No clear demonstrated difference in skill due to biology.
+
+Some statistical differences remain, e.g. on verbal skills + spatial skills. BUT, there does not appear to be a single difference whose results are not otherwise criticized (female better at verbal skills, but e.g read more), (male better at spatial skills but e.g. play more video games, and MRT test itself has been recently discussed as discriminating from the start).
+
 ### The Development of Children’s Gender Stereotypes About STEM and Verbal Abilities: A Preregistered Meta-Analytic Review of 98 Studies [@miller2024development]
 
 
