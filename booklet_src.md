@@ -27,7 +27,7 @@ Let's start with a good news:
 
 But:
 
- * 24% of international doctorates meet the symptoms to be classified as clinically depressed; [satinsky2021systematic]
+ * 24% of international doctorates meet the symptoms to be classified as clinically depressed; [@satinsky2021systematic]
  * 33% of 1877 french doctorates have been depressed; [@2]
  * 54% of french doctorates are exposed to stress; [@0]
  * 36,1 % out of 2100 french doctorates recognize having been victim of moral harassment or psychological violence. [@23]

@@ -267,6 +267,9 @@ assault."
 
 ![](biblio-pics/acascience-fig11.png)
 
+[@ipsosloreal]
+
+
 **Culture change**: "**L’idée impropre du bienfait de la compétition et
 de l’instabilité des postes pour promouvoir la
 production scientiﬁque des jeunes est à proscrire
