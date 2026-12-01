@@ -435,6 +435,7 @@ Don't be a passive bystander.
 
 ![](biblio-pics/brook-active-bystander.png)
 
+4D, 5D, 6D, the number values not much. The core think is training and picturing yourself doing somthing. Go from recognizing to thinking you should to something to deciding what to do to doing it.
 
 BUT: don't forget to protect yourself, it might be dangerous to act in positions of precarity. The people with a permanent position can more easily react and confront with less risks, and in fact, because it is easier for them, they can be seen as even more responsable to act.
 
@@ -475,7 +476,14 @@ sexual harassment is or is not tolerated." [@benya2018sexual]
 # Find allies
 
 
-The major focus of this talk has been to prevent the issues and focus on global change. If you are the target of something, the main first advice is: do not isolate yourself, you will always find allies in the lab.
+The major focus of this talk has been to prevent the issues and focus on global change. If you are the target of something, or if you are in doubt that something may have happened, there are three universals rules:
+ * We believe you.
+ * It is not your fault.
+ * You are not alone.
+
+
+
+Then, the main first advice is: do not isolate yourself, you will always find allies in the lab.
 
 Some options:
 
@@ -487,7 +495,10 @@ Some options:
  - whenever confiding in somebody, do check that they are ok with the idea of respecting your boundaries, and not taking any action on this subject without your clear consent. You must be the one in control of your situation. (this is were some universities are doing an horrible job, sometimes even deanonymizing complaints).
 - remember, it is not your fault.
 
-This cannot be an extensive list, but the actions mentioned here should already give you contact points that will give more extensive advices. Some contact points also exists and are worth mentioning, notably  https://clasches.fr/ and https://www.sos-homophobie.org/
+This cannot be an extensive list, but the actions mentioned here should already give you contact points that will give more extensive advices. 
+
+
+Some contact points also exists and are worth mentioning, notably (france)  https://clasches.fr/,  https://jetesoutiens.fr/ and https://www.sos-homophobie.org/
 
 
 # Final words
