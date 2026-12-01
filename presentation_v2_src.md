@@ -23,35 +23,36 @@ Discriminations, Harassment and Unwell-being in Academia - Understand, React and
 # Preliminaries
 
 
-This page summarizes a 1 hour presentation that can be given at research seminar, by researchers and for researchers. This page follows the overall structure of the presentation, and gives all references as clear links. 
+This page summarizes a 1 hour presentation focused on the research world. It is generic and relevant for all people working in a lab, but can be tailored for interns, phd students, junior or senior researchers, lab admin staff, ... 
 
-The pdf version of the slides can be found [here](presentation/presentation.pdf) and the libroffice source [here](presentation/presentation.odp) (it requires the [ubuntu condensed](https://www.1001freefonts.com/fr/ubuntu-condensed.font) font).
+This page follows the overall structure of the presentation, and gives all references as clear links. It in addition gives hints on how to give this presentation.
+
+The pdf version of the slides can be found [here](presentation_v2/presentation.pdf) and the libroffice source [here](presentation/presentation_v2.odp) (it requires the [ubuntu condensed](https://www.1001freefonts.com/fr/ubuntu-condensed.font) font).
 
 
 ## Abstract
 
-Many studies, internationally or nationally, demonstrate that the academic world suffers from discriminations, harassment and unwell-being issues.  It can be difficult to clearly acknowledge this and take actions against it, and it is of course even harder when we are in vulnerable positions and/or suffer from such issues directly. This talks tries to face head-on those challenges, trying to objectivize their scope, understanding their roots, and helping fight-back. We will focus on concrete possible actions that can help both witnesses and targets of dangerous situations happening right now to manage the emergency, but also on actions and policies that can help build an environment and a culture where such situations do not happen anymore, presenting concrete actions that can be taken at any levels of the hierarchy.
+Many studies, internationally or nationally, demonstrate that the academic world suffers from discriminations, harassment and unwell-being issues.  It can be difficult to clearly acknowledge this and take actions against it, and it is of course even harder when we are in vulnerable positions and/or suffer from such issues directly. This talks tries to face head-on those challenges, objectivizing their scope, understanding their roots, and helping fight-back. We will focus on concrete possible actions that can help both witnesses and targets of dangerous situations happening right now to manage the emergency, but also on actions and policies that can help build an environment and a culture where such situations do not happen anymore. 
+
 
 # Introduction
 
 ## Slide 1 - Research, is it good or is it bad?
 
-A short intro of the presenter:
+A short intro of the presenter, with a few details:
 > Hi, I'm XYZ, a researcher at ZYX in XYZ. I'm XY years old, and have been working in research for XX years. 
-Maybe a few details, such as research field? 
+(Presenter is going to be talking about difficult things, important to establish the contact and properly introduce themselves. Can add a few honest mentions of things they like, e.g. outside of research. ) 
  
- 
-I have seen that there are good things, and bad things, going on when working working in a research lab.
+ I have seen that there are good things, and bad things, going on when working working in a research lab.
 
 But, before, talking too much, I want to know what you think.
 
 
-*INTERACTION*: 
- - what do you think is good and nice about research and working in a lab? what do you think might be the downside, what could be hard and difficult? 
+**INTERACTION:** what do you think is good and nice about research and working in a lab? what do you think might be the downside, what could be hard and difficult? 
  
  
  
-Ask for propositions. Write all propositions, in a random text editor displayed on the screen or whiteboard, split between positive and negative. If lack of interaction, presenter can add one or two (don't care about orthograph or long sentences, type fast). Example of final result
+Ask for propositions. Write all propositions, in a random text editor displayed on the screen or whiteboard, split between positive and negative. If lack of interactions at first, presenter can add one or two (don't care about orthograph or long sentences, type fast). Example of final result
 ```
 Good/Nice/Easy:
  * freedom
@@ -81,15 +82,17 @@ Transition to title slide.
 
 ## Slide 2 - Discriminations, unwell-being, harassment, 
 
-Our goal is to understand the scale of those issues, where they come from, and fight back.
+The true title of this talk. Our goal is to understand the scale of those issues, where they come from, and fight back.
+
+The goal is not to scare anybody, but make sure that everybody is prepared. 
 
 ## Slide 3/4 
 
-References, please give feedback!
-
+Everything in the talk is sourced, with what appears to be good quality sources. See this website for references.
 
 # The good 
 
+Once again, the goal is not to be scary. People are happy doing research.
 
  * 74% of french doctorates are satisfied/very satisfied with their thesis. [@0]
  * 76% of researchers worldwide find purpose and fullfilment in their work. [@19]
@@ -114,6 +117,8 @@ Some factors of why it might be hard:
 * 25% of french university personal experience severe or rather sever discriminations. (606 out of 2399) [@weiss2023discriminations]
 
 
+So, let's try to understand each of those a bit more.
+
 # Unwell being
 
 * paper please: 65% of researchers indicated they were under tremendous pressure to publish papers [@19]
@@ -121,11 +126,13 @@ Some factors of why it might be hard:
 * culture of suffering: 42% of PhD students claimed that developing a mental health issue over the course of their research was considered “normal”. [@21]
 * isolation: 29% of french doctorates suffer from isolation [@0]
 
+But, unwell being of course comes from other places... Discriminations and Harassment.
+
 # Discriminations
 
 ##	Statistics on discriminations
 
-Let us take a look at a few **inequalities w.r.t. access to a higher status**.
+Let us take a look at a few objective **inequalities**.
 
 If we simply consider single variables analysis, we already see huge inequalities:
 
@@ -140,8 +147,6 @@ In France, many people feel they have been discriminated against in academia, ba
 
 
 The previous numbers are either correlations, when comparing the relative rates of the corresponding populations, or self declarative. So, while the numbers give a clear representation of the current state of inequalities and how they are lived, they do not tell us why it is this way, with potentially many different factors in play. 
-
-
 
 ## The discrimination stems from many active behaviours
 
@@ -160,6 +165,10 @@ Further, even with equal CVs, the evaluation is biased:
  - URM faculty received 7% more negative votes and were 44% less likely to receive unanimous votes from P&T committees  [@masters2024underrepresented]
   - Career breaks are discriminated against in CVs. [@kristal2023reducing]
 
+
+But, time to get to the worse. 
+
+**INTERACTION**: do you remember the statistics on sexual harassment? Did you expect more, less?
 
 
 
@@ -186,7 +195,6 @@ If a LGBT person don't feel that they can do their coming out at the lab, their 
 
 So, with our glasses off, it is time to tackle the omnipresent "invisible" phenomenom.
 
-
 ## Statistics on harassment
 
 
@@ -204,25 +212,42 @@ A massive consensus study report from the US national academies of sciences, eng
 
 ![](biblio-pics/benya2018sexual-fig-3.2.jpg)
 
+
+
+It can take many forms:
 ![](biblio-pics/lipinsky2022gender-fig1.png)
+Defs from  [@lipinsky2022gender](which are defs from the 2011 [istanbul convention](https://en.wikipedia.org/wiki/Istanbul_Convention))
+:
+ * Physical violence is any act which causes physical harm as a result of unlawful physical
+force, e.g. somebody threatened to hurt you physically or pushed you.
+ * Psychological violence is any act which causes psychological harm to an individual, e.g.
+somebody directed abusive comments towards you, interrupted you or spoke over you.
+ * Economic violence is any act or behaviour which causes economic harm to an individual,
+e.g. harmed your work/studies through restricting access to financial resources.
+ * Sexual violence is any sexual act performed on an individual without their consent.
+ * Sexual harassment includes unwanted verbal, nonverbal or physical conduct of a sexual
+nature, such as comments on looks or body, sending of images with sexual content, making
+sexist jokes or touching you.
+ * Online violence can take many forms, for example, cyberbullying, internet-based sexual
+abuse, non-consensual distribution of sexual images and text.
 
+**INTERACTION:** are all the terms clear here?
 
-Since their arrivals in french higher education, the share of students target of a sexual assault or rape, often reiterated, is **24% of women,  9% of men and 33% of transgenders/non binaries/queers** [@vss-alcool-mildeca]
+**INTERACTION:** what is 3%? 3% is already huge! Do the stats for your own lab.
+
+Also, since their arrivals in french higher education, the share of students target of a sexual assault or rape, often reiterated, is **24% of women,  9% of men and 33% of transgenders/non binaries/queers** [@vss-alcool-mildeca]
 
 
 ### Racism
 
 ![](biblio-pics/dhume2024quelles-fig1.png)
 
-Two important points here:
-* when we see 2%, it is 2% of everybody, not 2% of people likely to be targets of racism
-* 2% is already huge! Do the stats for your own lab.
+Of note, when we see 2%, it is 2% of everybody, not 2% of people likely to be targets of racism
+
 
 ### Everybody
 
 ![](biblio-pics/dhume2024quelles-fig2.png)
-
-
 
 
 
@@ -257,7 +282,7 @@ They also come from a very young age, as the exact same toy can be branded as a 
 
 
 
-# Active behaviors and power
+# Beyond bias, Active behaviors and power
 
 ### Leaky pipeline
 
@@ -292,7 +317,7 @@ In 6 to 7 out of 10 cases (rewritten as 65%), a "superior" is the culprit [@dhum
 61,1 % of sexists issues lived by researchers are in situations of power imbalance [@weiss2023discriminations]
 
 
-	
+
 # The roots of it all
 
 
@@ -411,7 +436,6 @@ Don't be a passive bystander.
 ![](biblio-pics/brook-active-bystander.png)
 
 
-
 BUT: don't forget to protect yourself, it might be dangerous to act in positions of precarity. The people with a permanent position can more easily react and confront with less risks, and in fact, because it is easier for them, they can be seen as even more responsable to act.
 
 ## Step 6: train yourself to answer back
@@ -422,8 +446,7 @@ BUT: don't forget to protect yourself, it might be dangerous to act in positions
  "risk of false accusations" - a 10 year study at a university evaluated that between 2 to 10% of accusations were false ones [@lisak2010false], 
  To be compared with the omipresence of agregations, maybe we should stop what has been proved to destroy people, rather than stop trying because of something that rarely happens, and is in fact detected (remember that in many cases, accusers have many forms of proofs, emails, text messages, witnesses, and that agressors often do many others)
  
- 
- 
+  
  
  "we are now discriminiting white men" - No, we are trying to remove privileges. The French revolution was not "discriminating noble mens" damnit.
  
@@ -452,13 +475,91 @@ sexual harassment is or is not tolerated." [@benya2018sexual]
 # Find allies
 
 
+The major focus of this talk has been to prevent the issues and focus on global change. If you are the target of something, the main first advice is: do not isolate yourself, you will always find allies in the lab.
+
+Some options:
+
+ - find other person from your group/department/lab that are talking out on this are good contact point to discuss any issue you may have, or even issues for which you are unsure you may have.
+ - union are historically the first one who stood out against all this, they can be good contact points.
+ - it is a good idea to document what is happening to you, even small things, mails, messages, your emotional state after a meeting witnessed by other people. Most harassment cases have in fact many evidence to build on. This will give you options later on.
+ - head of labs/department must offer you options (remind them that they are legally responsible for your health at the workplace): even if your harasser is not officially condemned, the harasser can be isolated from the research activity of the lab, the seminars, the team meals, etc etc. If the lab is not willing to help reduce the ease with which the harasser can act, you should at least be offered a new workplace where you would be safe, potentially helped in finding new advisors if the issue come from them.
+ - labs and universities have dedicated resources, not all efficient of course. But, a formal reporting mechanism can be the only way to get a final decision against an harasser.
+ - whenever confiding in somebody, do check that they are ok with the idea of respecting your boundaries, and not taking any action on this subject without your clear consent. You must be the one in control of your situation. (this is were some universities are doing an horrible job, sometimes even deanonymizing complaints).
+- remember, it is not your fault.
+
+This cannot be an extensive list, but the actions mentioned here should already give you contact points that will give more extensive advices. Some contact points also exists and are worth mentioning, notably  https://clasches.fr/ and https://www.sos-homophobie.org/
+
 
 # Final words
 
-Bad things are here. And things might even be worthening soon, because we are still victim from the bad things done outside.
+Bad things are here. 
 
-![](biblio-pics/sif-com-fig4.png)
 
+And I'm sick, because research could be awesome. It should be awesome. But it is ruined by all this.
+
+Still. There is one thing to keep in mind. We are not powerless. We can fight back.
+
+
+# Appendices - actions for other peoples
+
+ 
+## Everywhere, question if we can't do better
+
+### PhD advisors
+
+Follow mentoring trainings, that do take into account power imbalance.  Favor co-supervision rather than one-to-one.  Give resources to your students, on possible careers, local listeners. Be early on feedback and don't impose any crunch.  Feel responsible (wich you legally are) for the wellbeing of your students. Emancipate students, don't exploit them.
+
+And when doing the committee thesis invitation, care about inequalities and pressure.
+
+Men inviting women are putting pressure on women, and that participates to the fact that whitin owmen, the repartition is horrible. 
+
+![](pics/examiner.pu.sec27.png)
+
+Idea - always include in your invitation mails for women : "If you have more than 2 or 3 thesis committees already planned this year, please decline this invitation."
+
+Also, see https://egalite-fh.irisa.fr/presentation-recommandations/comites-de-selection-combien-dinvitations-accepter/ for how many committees it is reasonable to go to as a woman, and what kind of invitation mails should be avoided.
+
+
+### Department/lab heads
+
+
+ - Frequent climate surveys update
+ - Include "whithin" the usual scientific seminar talks on this. (if in need of inspiration   https://egalite-fh.irisa.fr/animation/seminaire-fifty-fifty/)
+ - Impose mentoring training, diversity workshop, bystander training
+ - Reduce hierarchical structures, diffuse power
+  
+
+
+### Hiring 
+
+
+bias training? The efficiency of implicit-association training impact is unclear.
+
+See e.g. the study at Berkley:
+![](biblio-pics/culpepper2023rubrics-fig20a.png)
+
+
+But, between 2017 and 2022, the Astro3d center reached parity, from 38% to 50%. [@kewley2023achievement]
+
+
+Things to try!
+
+ - have a women for president, but a men for the administrative part (sending out invitations, doing the planing, etc) (to fight against the male president backlash  [@deschamps2024gender])
+ - have clear goals and general agreement on the diversity issue and discriminations. [@goulden2019searching]
+ - when possible, shape the job description to target diversity [@goulden2019searching]
+ - ask for CVs without dates, only experience lengths  [@kristal2023reducing] [@biteam]
+ - agree before hands on criterion and use rubrics (but be careful, a rubric can in itself discriminate, if based on something unequally easy to do)  [@culpepper2023rubrics] [@biteam]
+ - have a jury member be responsible for highlightings whenever a new criterion appears or disappear when evaluating a person.
+ - evaluate speech time repartition in jurys? (http://arementalkingtoomuch.com/) It is an objective feedback that everybody can take home and reflect on, but also a lacking data point.
+ - for people who will be teaching, include a question on what they would do in front of a discriminating situation among students: 'A bachelor male student does not want to do a group project with a female student, stating that women are bad at computer science, how do you answer them?' (aiming for skill-based evaluation and awareness of those issue [@biteam])
+ 
+ 
+And maybe, some crazy ideas
+
+ - explicit quotas, to restore some form of merit?
+ - abolish prizes?
+ - abolish one-to-one thesis supervision?
+ - push for randomized based hiring? (make a pool of candidates passing requirments to be a good researcher, then random draw)
 
 
 
