@@ -23,52 +23,240 @@ Discriminations, Harassment and Unwell-being in Academia - Understand, React and
 # Preliminaries
 
 
-This page summarizes a 1 hour presentation that can be given at research seminar, by researchers and for researchers. This page follows the overall structure of the presentation, and gives all references as clear links. 
+This page summarizes a 1 hour presentation focused on the research world. It is generic and relevant for all people working in a lab, but can be tailored for interns, phd students, junior or senior researchers, lab admin staff, ... 
 
-The pdf version of the slides can be found [here](presentation/presentation.pdf) and the libroffice source [here](presentation/presentation.odp) (it requires the [ubuntu condensed](https://www.1001freefonts.com/fr/ubuntu-condensed.font) font).
+This page follows the overall structure of the presentation, and gives all references as clear links. It in addition gives hints on how to give this presentation.
+
+The pdf version of the slides can be found [here](presentation_v2/presentation.pdf) and the libroffice source [here](presentation/presentation_v2.odp) (it requires the [ubuntu condensed](https://www.1001freefonts.com/fr/ubuntu-condensed.font) font).
 
 
 ## Abstract
 
-Many studies, internationally or nationally, demonstrate that the academic world suffers from discriminations, harassment and unwell-being issues.  It can be difficult to clearly acknowledge this and take actions against it, and it is of course even harder when we are in vulnerable positions and/or suffer from such issues directly. Following the researcher mindset, this talk will browse through many scientific results and try to discover through several hypothesis what are the root causes of those issues in our academic world. We will highlight that the causes are not only external and outside our control: equipped with a full understanding of the issues, it is possible to act against them every day, as researchers and within our labs. We will focus on concrete possible actions that can help both witnesses and targets of dangerous situations happening right now to manage the emergency, but also on actions and policies that can help build an environment and a culture where such situations do not happen anymore, presenting concrete actions that can be taken at any levels of the hierarchy.
-
+Many studies, internationally or nationally, demonstrate that the academic world suffers from discriminations, harassment and unwell-being issues.  It can be difficult to clearly acknowledge this and take actions against it, and it is of course even harder when we are in vulnerable positions and/or suffer from such issues directly. This talks tries to face head-on those challenges, objectivizing their scope, understanding their roots, and helping fight-back. We will focus on concrete possible actions that can help both witnesses and targets of dangerous situations happening right now to manage the emergency, but also on actions and policies that can help build an environment and a culture where such situations do not happen anymore. 
 
 
 # Introduction
 
-This talk will talk about Discriminations, Harassment and Unwell-being in academia. So, we will talk about bad and sad things in this talk. But, it stems from a positive intent, we will be trying to understand everything in order to be able to fight it, and we will notably be looking for what is the link between those three things. (hence, the talk might seem to go in many directions, until it should all make sense.)
+## Slide 1 - Research, is it good or is it bad?
 
-So, yes, we will talk about bad things. But, we can get through it. Indeed, we are researchers, so faced with a problem, we should try to tackle it together, make some hypothesis and attempts, be wrong, try again, be wrong and wrong until we are right a little bit more, and iterate until we make progress. And all I will be talking about are problems that make us do bad science. So, collectively, let's be researchers. Let's be problem solver. Let's find out how to do good science!
+A short intro of the presenter, with a few details:
+> Hi, I'm XYZ, a researcher at ZYX in XYZ. I'm XY years old, and have been working in research for XX years. 
+(Presenter is going to be talking about difficult things, important to establish the contact and properly introduce themselves. Can add a few honest mentions of things they like, e.g. outside of research. ) 
+ 
+ I have seen that there are good things, and bad things, going on when working working in a research lab.
+
+But, before, talking too much, I want to know what you think.
 
 
-We are researcher? Yes, so as most as possible, many things from this talk are sourced, and, I dare say it, for many points, very seriously so. (and if not, we can improve on it together!)
+**INTERACTION:** what do you think is good and nice about research and working in a lab? what do you think might be the downside, what could be hard and difficult? 
+ 
+ 
+ 
+Ask for propositions. Write all propositions, in a random text editor displayed on the screen or whiteboard, split between positive and negative. If lack of interactions at first, presenter can add one or two (don't care about orthograph or long sentences, type fast). Example of final result
+```
+Good/Nice/Easy:
+ * freedom
+ * curiosity, stimulation
+ * collaborations
+ * variety
+ 
+Bad/Hard/Mean:
+ * always hard to find something new
+ * pressure (publish or perish)
+ * overworking
+ * failing/being wrong everyday
+```
 
-Many of the things here come from massive consensus report from the academical sciences, countless studies and metareviews.
+Once stopping to add things, copy paste everything (to save the original list), and then start removing the lines that corresponds to things inherent/necessary to research, i.e "doing some novel scientific work".
+```
+Good/Nice/Easy:
+ 
+Bad/Hard/Mean:
+ * pressure (publish or perish)
+ * overworking
+```
+
+If they were not mentioned, add discriminations, unwell-being and harassment in the bad things non inherent. Merge/group things if needed.
+
+Transition to title slide.
+
+## Slide 2 - Discriminations, unwell-being, harassment, 
+
+The true title of this talk. Our goal is to understand the scale of those issues, where they come from, and fight back.
+
+The goal is not to scare anybody, but make sure that everybody is prepared. 
+
+## Slide 3/4 
+
+Everything in the talk is sourced, with what appears to be good quality sources. See this website for references.
+
+# The good 
+
+Once again, the goal is not to be scary. People are happy doing research.
+
+ * 74% of french doctorates are satisfied/very satisfied with their thesis. [@0]
+ * 76% of researchers worldwide find purpose and fullfilment in their work. [@19]
+
+# The bad
+
+Some factors of why it might be hard:
+
+- First time failing  (we were never faced with failure in high-school or university, until we arrived in research)
+- No tick boxes (there is not right or wrong answer, there might not even be a question)
+- Unclimbed mountain (we are doing something never done before)
+- Impostor syndrom (we often feel like we are trying to do something to hard for us)
+
+
+# The ugly
+
+* ~29% of phd student depressed, which is an average between:
+	* 24% of international doctorates meet the symptoms to be classified as clinically depressed; [@satinsky2021systematic]
+	* 33% of 1877 french doctorates have been depressed; [@2]		
+* 38% of researchers feel at least fairly often overwhelmed in a work month [@19]	
+* 49% of women scientists encounter sexual harassment at the lab [@ipsosloreal]
+* 25% of french university personal experience severe or rather sever discriminations. (606 out of 2399) [@weiss2023discriminations]
+
+
+So, let's try to understand each of those a bit more.
+
+# Unwell being
+
+* paper please: 65% of researchers indicated they were under tremendous pressure to publish papers [@19]
+* overwork: 50% of internatioal phd student work over 50h/week [@woolston2019phds]
+* culture of suffering: 42% of PhD students claimed that developing a mental health issue over the course of their research was considered “normal”. [@21]
+* isolation: 29% of french doctorates suffer from isolation [@0]
+
+But, unwell being of course comes from other places... Discriminations and Harassment.
+
+# Discriminations
+
+##	Statistics on discriminations
+
+Let us take a look at a few objective **inequalities**.
+
+If we simply consider single variables analysis, we already see huge inequalities:
+
+ - **men** are **2.6 times** more likely to become a professor
+ - **somebody without a declared disability** is **4.6 times** more likely to become a uni staff
+ - a **white person** is **6.2 times** more likely to become a UK professor than a **black person**
+ - somebody with **a close relative with a PhD** is **at least 2.4 times** more likely to get a PhD
  
 
+And more! there are also weight related discrimination, religion related discrimnation, or LGBTQIA+ discrimination. 
+In France, many people feel they have been discriminated against in academia, based on a wide range of criterions. And it should be noted that those criterions **accumulate**.
 
-We are researcher? So, let's go together on an investigation!
+
+The previous numbers are either correlations, when comparing the relative rates of the corresponding populations, or self declarative. So, while the numbers give a clear representation of the current state of inequalities and how they are lived, they do not tell us why it is this way, with potentially many different factors in play. 
+
+## The discrimination stems from many active behaviours
+
+A men is way more likely to get a better CV:
+
+ - Men spend more time doing research, and leaves the less rewarding work to women.  [@winslow2010gender] [@o2017asked]
+ - Men self-cite 70 percent more than women [@king2017men]
+ - Female authored papers are less cited  [@bendels2018gender], and notably less likely to be cited by men [@koffi2021gendered]
+ - Having children leads to a significant decline in the number of publications by women, while not affecting the number of publications by men.  [@lutter2020there]
  
+Further, even with equal CVs, the evaluation is biased: 
 
-# The state of things, a first glance
-
-##	Statistics on parity in CS
-
-### Evidence 1: a stable lack of women in french CS
-
-
-We see that for the last 10 years, there is a stable ratio of ~24% of women in permanent positions in the computer science french academia.
-
-![](pics/plot-positions-pu-mcf.png)
+ - A women name on a CV implies evaluation bias [@steinpreis1999impact]
+ - The "two-body" problem is only used to refuse women not seen as movable [@rivera2017two]
+ - Women don't get credit for group collaborations, while men do.  [@sarsons2017recognition]
+ - URM faculty received 7% more negative votes and were 44% less likely to receive unanimous votes from P&T committees  [@masters2024underrepresented]
+  - Career breaks are discriminated against in CVs. [@kristal2023reducing]
 
 
-### Evidence 2: the leaky pipeline in science
+But, time to get to the worse. 
 
-![](biblio-pics/shefigure-stem.png)
+**INTERACTION**: do you remember the statistics on sexual harassment? Did you expect more, less?
 
-It is a general fact, for all of STEM and across europe.
 
-### Hypothesis 1: biases and stereotypes?
+
+# Harassment
+
+## The magical hidding glasses, by Privileged Inc (TM)
+
+Is there anything striking about this image?
+
+![](biblio-pics/man_woman_holding_hands.jpg)
+
+And those one?
+
+![](biblio-pics/two_men_holding_hands.jpg)
+![](biblio-pics/two_women_holding_hands.jpg)
+
+For heteorsexual, holding hands is not a question, it is taken for granted. For an homosexual couple, it feels widely different, you see the looks of some people, questioning stare, judgind stare. And we can feel threatened. It is factually a risk.
+
+-> If you are not the victim of a prejudice, we don't see it. We might not even see it is a privilege!
+
+It is harder for an homosexual in a relationship to talk at work about what they did last weekend, whitout having to do a coming out.
+
+If a LGBT person don't feel that they can do their coming out at the lab, their life is concretely more difficult there.
+
+So, with our glasses off, it is time to tackle the omnipresent "invisible" phenomenom.
+
+## Statistics on harassment
+
+
+### It is everywhere, notably gender based
+
+The evidence is overwhelming, sexual-harassment (which incllude sexual coercion, unwanted sexual attention, but also gender harassment, any putdown or hostility based on gender)
+is everywhere.
+
+
+Wordwide survey:
+![](biblio-pics/acascience-fig11.png)
+
+A massive consensus study report from the US national academies of sciences, engineering and medecine.
+![](biblio-pics/benya2018sexual-fig-3.1.png)
+
+![](biblio-pics/benya2018sexual-fig-3.2.jpg)
+
+
+
+It can take many forms:
+![](biblio-pics/lipinsky2022gender-fig1.png)
+Defs from  [@lipinsky2022gender](which are defs from the 2011 [istanbul convention](https://en.wikipedia.org/wiki/Istanbul_Convention))
+:
+ * Physical violence is any act which causes physical harm as a result of unlawful physical
+force, e.g. somebody threatened to hurt you physically or pushed you.
+ * Psychological violence is any act which causes psychological harm to an individual, e.g.
+somebody directed abusive comments towards you, interrupted you or spoke over you.
+ * Economic violence is any act or behaviour which causes economic harm to an individual,
+e.g. harmed your work/studies through restricting access to financial resources.
+ * Sexual violence is any sexual act performed on an individual without their consent.
+ * Sexual harassment includes unwanted verbal, nonverbal or physical conduct of a sexual
+nature, such as comments on looks or body, sending of images with sexual content, making
+sexist jokes or touching you.
+ * Online violence can take many forms, for example, cyberbullying, internet-based sexual
+abuse, non-consensual distribution of sexual images and text.
+
+**INTERACTION:** are all the terms clear here?
+
+**INTERACTION:** what is 3%? 3% is already huge! Do the stats for your own lab.
+
+Also, since their arrivals in french higher education, the share of students target of a sexual assault or rape, often reiterated, is **24% of women,  9% of men and 33% of transgenders/non binaries/queers** [@vss-alcool-mildeca]
+
+
+### Racism
+
+![](biblio-pics/dhume2024quelles-fig1.png)
+
+Of note, when we see 2%, it is 2% of everybody, not 2% of people likely to be targets of racism
+
+
+### Everybody
+
+![](biblio-pics/dhume2024quelles-fig2.png)
+
+
+
+
+
+# WHY???
+
+
+### Biases and stereotypes?
 
 A typical hypothesis to explain this lack of parity are biases and stereotypes. And yes, our brains are biased, no questions asked. On the following picture, it is for instance quite difficult to find out what is changing between the two pictures.
 
@@ -91,11 +279,14 @@ They also come from a very young age, as the exact same toy can be branded as a 
 ![](biblio-pics/rw-slime-m.jpg)
 
 
-So, it is all explained because women believe they don't belong in CS? 
 
-### Counter-evidence: the leaky pipeline is everywhere
 
-There is some counter-evidence to the idea that gender bias for CS explain everything. Notably, the leaky pipeline is everywhere in academia, not just in CS/math/physics/engineering.
+
+# Beyond bias, Active behaviors and power
+
+### Leaky pipeline
+
+The leaky pipeline is everywhere in academia, not just in CS/math/physics/engineering.
 
 ![](biblio-pics/shefigure-all.png)
 
@@ -106,189 +297,27 @@ There is some counter-evidence to the idea that gender bias for CS explain every
 ![](biblio-pics/cnu-mcf-pu-p4.png)
 
 
-So, there should be more things that explain this phenomenon, it is not linked to CS only.So, let's explore more facts! (and seemingly change subject, but bear with me!)
 
-## Unwell being
+### Disriminations
 
-### Evidence 3: depression
+PhD students suffer from discriminations 3 to 4 times more than the other categories of people working at a lab. [@dhume2024quelles]
 
-16 studies wordwide, 24% of depression among phd students  [@satinsky2021systematic]
+A few specific dominaions in the PhD relation:
+ * your director own your money, your contract
+ * your director has the network
+ * your director "shines" with its knowledge
+ * you often have isolated meetings
+ * your director sets the standard about worktime and workculture
 
-![](biblio-pics/satinsky2021systematic-fig2.png)
+### Agressors
 
+In 6 to 7 out of 10 cases (rewritten as 65%), a "superior" is the culprit [@dhume2024quelles]
 
-(TBC with 5/7% general population, and 13/15% for young adults)
 
+61,1 % of sexists issues lived by researchers are in situations of power imbalance [@weiss2023discriminations]
 
-### Evidence 4: overwork
 
-From a 6000 phd student survey by nature. [@woolston2019phds]
-![](biblio-pics/woolston2019phds.png)
 
-Trivia: a 60 to 70 hours per week appears to be the average back in 1870, (see [our world in data article](https://ourworldindata.org/working-more-than-ever).
-
-### Evidence 5: everybody is overwhelmed
-
-Wordwide survey [@19]
-
-![](biblio-pics/cactus-feeling.png)
-
-### Hypothesis: it is natural, research is by essence hard
-
-
-Some factors of why it might be hard:
-
-
-- First time failing  (we were never faced with failure in high-school or university, until we arrived in research)
-- No tick boxes (there is not right or wrong answer, there might not even be a question)
-- Unclimbed mountain (we are doing something never done before)
-- Impostor syndrom (we often feel like we are trying to do something to hard for us)
-
-### Counter-evidence: who the hell are we kidding?
-
-Yes, research is hard by essence. But, let's go work from midnight to 8am in a factory, and we'll see what is also by essence a hard job. The overall unwell being in academia is far from being explained by those basic explanations.
-
-
-So: can I find some other things that explain the bad experiences, and the gender-gap? Beyond the "research is naturally hard" and "there is just some stereotypes playing against women in CS"? 
-
-
-### The missing link
-
-We have seen that:
-
-- there is too much unwell-being
-- there is a leaky pipeline
-
-Notice that for the first one, it is the worst at the bottom of the power ladder. For the second one, the share of women is worse and worse the higher we go in the power ladder.
-
-So, there seems to be something linked with power here....
-
-# The state of things, looking deeper 
-
-
-
-The issue is way bigger than it may seem for a lot of people.
-
-
-##	Statistics on discriminations
-
-Let us go back to the lack of women, but now, having the notion of power in mind, let's read the inequal repartition as **inequalities w.r.t. access to a higher status**.
-
-If we simply consider single variables analysis, we already see huge inequalities:
-
- - **men** are **2.6 times** more likely to become a professor
- - **somebody without a declared disability** is **4.6 times** more likely to become a uni staff
- - a **white person** is **6.2 times** more likely to become a UK professor than a **black person**
- - somebody with **a close relative with a PhD** is **at least 2.4 times** more likely to get a PhD
- 
-
-And more! there are also weight related discrimination, religion related discrimnation, or LGBTQIA+ discrimination. 
-In France, many people feel they have been discriminated against in academia, based on a wide range of criterions. And it should be noted that those criterions **accumulate**.
-
-![](biblio-pics/dhume2024quelles-fig1.png)
-![](biblio-pics/dhume2024quelles-fig2.png)
-
-
-The previous numbers are either correlations, when comparing the relative rates of the corresponding populations, or self declarative. So, while the numbers give a clear representation of the current state of inequalities and how they are lived, they do not tell us why it is this way, with potentially many different factors in play. 
-
-### The discrimination stems from many active behaviours
-
-A men is way more likely to get a better CV:
-
- - Men spend more time doing research, and leaves the less rewarding work to women.  [@winslow2010gender] [@o2017asked]
- - Men self-cite 70 percent more than women [@king2017men]
- - Female authored papers are less cited  [@bendels2018gender], and notably less likely to be cited by men [@koffi2021gendered]
- - Having children leads to a significant decline in the number of publications by women, while not affecting the number of publications by men.  [@lutter2020there]
- 
- 
-
-Further, even with equal CVs, the evaluation is biased: 
-
- - A women name on a CV implies evaluation bias [@steinpreis1999impact]
- - The "two-body" problem is only used to refuse women not seen as movable [@rivera2017two]
- - Women don't get credit for group collaborations, while men do.  [@sarsons2017recognition]
- - URM faculty received 7% more negative votes and were 44% less likely to receive unanimous votes from P&T committees  [@masters2024underrepresented]
-  - Career breaks are discriminated against in CVs. [@kristal2023reducing]
-
-### Men are gate-keeping
-
-The worst thing is that men are in fact actively (wether counciously or incouncisouly) fighting back against change.
-
-
-The french 2015 reform, where a share of at least 40% women was imposed on hiring committee, in fact had negative impact on STEM fields, where women were judged more harshly.  [@deschamps2024gender]
-![](biblio-pics/deschamps2024gender-fig3.png)
-
-**the negative effect of the reform is concentrated in committees headed by men, this result seems driven by the reaction of men to the reform**
-
-
-**male evaluators become less favorable toward female candidates as soon as a female evaluator joins the committee** [@bagues2017does]
-
--> So, the people with privileges have many behaviours that enforce those privilege, up to gate-keeping. 
-
-
-
-All this is evidence based: fun fact, you are more likely to refuse those facts if you are a man! [@handley2015quality]
-
- In fact, it is often that our brains don't see some things (remember the previous illusion), and it can be very hard to finally see them. But, we need to see more things to unlock the final piece of the puzzle.
- 
-## The magical hidding glasses, by Privileged Inc (TM)
-
-Is there anything striking about this image?
-
-![](biblio-pics/man_woman_holding_hands.jpg)
-
-And this one?
-
-![](biblio-pics/two_men_holding_hands.jpg)
-
-For heteorsexual, holding hands is not a question, it is taken for granted. For an homosexual couple, it feels widely different, you see the looks of some people, questioning stare, judgind stare. And we can feel threatened. It is factually a risk.
-
--> If you are not the victim of a prejudice, we don't see it. We might not even see it is a privilege!
-
-It is harder for an homosexual in a relationship to talk at work about what they did last weekend, whitout having to do a coming out.
-
-If a LGBT person don't feel that they can do their coming out at the lab, their life is concretely more difficult there.
-
-So, with our glasses off, it is time to tackle the omnipresent "invisible" phenomenom.
-
-## Statistics on harassment
-
-
-### It is everywhere
-
-The evidence is overwhelming, sexual-harassment (which incllude sexual coercion, unwanted sexual attention, but also gender harassment, any putdown or hostility based on gender)
-is everywhere.
-
-
-Wordwide survey:
-![](biblio-pics/acascience-fig11.png)
-
-A massive consensus study report from the US national academies of sciences, engineering and medecine.
-![](biblio-pics/benya2018sexual-fig-3.1.png)
-
-![](biblio-pics/benya2018sexual-fig-3.2.jpg)
-
-![](biblio-pics/lipinsky2022gender-fig1.png)
-
-### It targets many groups differently
-
-![](biblio-pics/lipinsky2022gender-table1.png)
-
-
-Since their arrivals in french higher education, the share of students target of a sexual assault or rape, often reiterated, is **24% of women,  9% of men and 33% of transgenders/non binaries/queers** [@vss-alcool-mildeca]
-
-
-![](biblio-pics/moran2020.png)
-
-### Of course it has consequences, people are quitting, subperforming
-
-![](biblio-pics/lipinsky2022gender-fig3.png)
-
-![](biblio-pics/lipinsky2022gender-fig4.png)
-
-
-	
-	
 # The roots of it all
 
 
@@ -333,59 +362,8 @@ A very fine grained competitive landscape:
  - when applying for a position/promotion
  - when getting "recognition" (an award, invited talks)
 
-## Is all this an issue?
-
-Ok, first of, morally, of course. Right?
-
-But, if it is really needed, some additional arguments.
-
-### Philosophy
-
-It is broadly recognized that science is unethical when it involves misstreating human beings in experiments. 
-
-But, wait. Should'nt this be " science is unethical when it involves misstreating human beings". Aren't colleagues, no matter there position (permanent, PhD), their beliefs, their gender, their whatever, **human beings**.
-
-In our labs where harassment is riffed, science is unethical, and there is a dire need for change
-
-### A lack of diversity leads to biased and dangerous science
-
- - airbags systems have been designed historcally for men body shapes, leading to less chances for women to survive car crashes
- - medicine is dosed for men, with few womens in cohorts (19% for antiviral, 38% for vaccins, 11% for aids)
- - women have distinct symptoms sometimes - yentl syndrom for cardiovascular diceases  (women with such conditions have 10% more chances of dying when arriving at the hospital)
- - LLM with racist or sexist bias, now deployed in companies to filter CVs.
- 
- 
-### Diversity breads inovation! 
-
- **publications by mixed-gender teams are more cited**  [@campbell2013gender]
- **science by mixed-gender teams is better** (though underrepresetend, significantly more novel and impactfull) [@yang2022gender]
-"**diversity** in inputs by author ethnicity, location, and references
-**leads to greater contributions to science** as measured by impact factors and citations."  [@freeman2015collaborating]
-**Diverse scholars are more innovative, but their work is taken up by others less than it should be**  [@hofstra2020diversity]
-
 
 # Act
-
-
-
-Three different point of view:
-
-  * individual: when we wonder what women lacks -> mentoring, networking
-  * societal: when it is not related to academia: help child care, part time dispositives
-  * organisational: institutions are producing inequalities, they must take action, to fight gender harassment, inclusivity. fight against stereotypes, quotas
-
-
-Institutions do not do enough: do not adress the most common form of harassment (gender-harassment), provide report procedure opaque  [@he2024association] and inefficient, leading to a feeling of betrayal [@bergeron2025can], and often focused on protecting the image of the institution  [@faniko2021inegalites]. Universities focus on following the law meant to reduce discrimination, which had little impact on harassment. [@benya2018sexual] Most targets of harassment don't report issues. [@lipinsky2022gender]
-
-Actually, scratch that, a fourth point of view:
- * ours. We do the research, we are part of this toxic culture, and we have power over it. We can be the change. 
- 
-And, as a global change is needed, we must be part of it, it must come from us: 
- 
-"A **systemwide change to the culture and climate** in higher education is
-required to prevent and effectively address all three forms of sexual harassment."   [@benya2018sexual]
-
-We need to focus on **broad cultural change**  [@johnson2015potential]
 
 ## Step 1: don't be shitheads
 
@@ -401,7 +379,7 @@ The basic general rules:
  - Don’t make general comments about some group X having some supposed characteristics
  - ...
 
-
+INTERACTION: anything to add to the basics?
 
 ## Step 2: question the toxic culture, spread a better mentality
 
@@ -444,7 +422,11 @@ Look at problematic situations and see them as problematic.
 
 ![](resources/violencemeter.png)
 
-https://didthisreallyhappen.net/
+
+
+INTERACTION: ask the personal ranking of the 4 middle propositions.
+
+Should not get the same result for everybody, stress this limit of the violencemeter: it gives indications, does not aim to be a perfect ordering.
 
 
 ## Step 5: recognize what is going on
@@ -453,7 +435,7 @@ Don't be a passive bystander.
 
 ![](biblio-pics/brook-active-bystander.png)
 
-
+4D, 5D, 6D, the number values not much. The core think is training and picturing yourself doing somthing. Go from recognizing to thinking you should to something to deciding what to do to doing it.
 
 BUT: don't forget to protect yourself, it might be dangerous to act in positions of precarity. The people with a permanent position can more easily react and confront with less risks, and in fact, because it is easier for them, they can be seen as even more responsable to act.
 
@@ -465,8 +447,7 @@ BUT: don't forget to protect yourself, it might be dangerous to act in positions
  "risk of false accusations" - a 10 year study at a university evaluated that between 2 to 10% of accusations were false ones [@lisak2010false], 
  To be compared with the omipresence of agregations, maybe we should stop what has been proved to destroy people, rather than stop trying because of something that rarely happens, and is in fact detected (remember that in many cases, accusers have many forms of proofs, emails, text messages, witnesses, and that agressors often do many others)
  
- 
- 
+  
  
  "we are now discriminiting white men" - No, we are trying to remove privileges. The French revolution was not "discriminating noble mens" damnit.
  
@@ -490,6 +471,47 @@ ment."  [@benya2018sexual]
 climate—the degree to which those in the organization perceive that
 sexual harassment is or is not tolerated." [@benya2018sexual]
 
+
+ 
+# Find allies
+
+
+The major focus of this talk has been to prevent the issues and focus on global change. If you are the target of something, or if you are in doubt that something may have happened, there are three universals rules:
+ * We believe you.
+ * It is not your fault.
+ * You are not alone.
+
+
+
+Then, the main first advice is: do not isolate yourself, you will always find allies in the lab.
+
+Some options:
+
+ - find other person from your group/department/lab that are talking out on this are good contact point to discuss any issue you may have, or even issues for which you are unsure you may have.
+ - union are historically the first one who stood out against all this, they can be good contact points.
+ - it is a good idea to document what is happening to you, even small things, mails, messages, your emotional state after a meeting witnessed by other people. Most harassment cases have in fact many evidence to build on. This will give you options later on.
+ - head of labs/department must offer you options (remind them that they are legally responsible for your health at the workplace): even if your harasser is not officially condemned, the harasser can be isolated from the research activity of the lab, the seminars, the team meals, etc etc. If the lab is not willing to help reduce the ease with which the harasser can act, you should at least be offered a new workplace where you would be safe, potentially helped in finding new advisors if the issue come from them.
+ - labs and universities have dedicated resources, not all efficient of course. But, a formal reporting mechanism can be the only way to get a final decision against an harasser.
+ - whenever confiding in somebody, do check that they are ok with the idea of respecting your boundaries, and not taking any action on this subject without your clear consent. You must be the one in control of your situation. (this is were some universities are doing an horrible job, sometimes even deanonymizing complaints).
+- remember, it is not your fault.
+
+This cannot be an extensive list, but the actions mentioned here should already give you contact points that will give more extensive advices. 
+
+
+Some contact points also exists and are worth mentioning, notably (france)  https://clasches.fr/,  https://jetesoutiens.fr/ and https://www.sos-homophobie.org/
+
+
+# Final words
+
+Bad things are here. 
+
+
+And I'm sick, because research could be awesome. It should be awesome. But it is ruined by all this.
+
+Still. There is one thing to keep in mind. We are not powerless. We can fight back.
+
+
+# Appendices - actions for other peoples
 
  
 ## Everywhere, question if we can't do better
@@ -549,36 +571,6 @@ And maybe, some crazy ideas
  - abolish prizes?
  - abolish one-to-one thesis supervision?
  - push for randomized based hiring? (make a pool of candidates passing requirments to be a good researcher, then random draw)
-
-
-### When the worst is for you: small worlds on how to survive and get through it
-
-The major focus of this talk has been to prevent the issues and focus on global change. If you are the target of something, the main first advice is: do not isolate yourself, you will always find allies in the lab.
-
-Some options:
-
- - find other person from your group/department/lab that are talking out on this are good contact point to discuss any issue you may have, or even issues for which you are unsure you may have.
- - union are historically the first one who stood out against all this, they can be good contact points.
- - it is a good idea to document what is happening to you, even small things, mails, messages, your emotional state after a meeting witnessed by other people. Most harassment cases have in fact many evidence to build on. This will give you options later on.
- - head of labs/department must offer you options (remind them that they are legally responsible for your health at the workplace): even if your harasser is not officially condemned, the harasser can isolated from the research activity of the lab, the seminars, the team meals, etc etc. If the lab is not willing to help reduce the ease with which the harasser can act, you should at least be offered a new workplace where you would be safe, potentially helped in finding new advisors if the issue come from them.
- - labs and universities have dedicated resources, not all efficient of course. But, a formal reporting mechanism can be the only way to get a final decision against an harasser.
- - whenever confiding in somebody, do check that they are ok with the idea of respecting your boundaries, and not taking any action on this subject without your clear consent. You must be the one in control of your situation. (this is were some universities are doing an horrible job, sometimes even deanonymizing complaints).
-- remember, it is not your fault.
-
-This cannot be an extensive list, but the actions mentioned here should already give you contact points that will give more extensive advices. Some contact points also exists and are worth mentioning, notably  https://clasches.fr/ and https://www.sos-homophobie.org/
-
-
-
-# Final words
-
-Bad things are here. And things might even be worthening soon, because we are still victim from the bad things done outside.
-
-![](biblio-pics/sif-com-fig4.png)
-
-But, we are researchers. So, let's be researchers. Let's solve this problem!
-
-And if you feel disconfort on all this, be a researcher. Take this new data point, and question it. Is this disconfort what so many others feels all the time?
-
 
 
 
